@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>T. Gopi Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>T. Gopi</h1>
+        <p>B.E ECE Student | 3rd Year</p>
+    </header>
+
+    <!-- About -->
+    <section>
+        <h2>About Me</h2>
+        <p>
+            I am T. Gopi, a 3rd-year Electronics and Communication Engineering student.
+            I have strong interest in Embedded Systems, VLSI Design, and Artificial Intelligence.
+            I am passionate about developing innovative solutions using both hardware and software technologies.
+            My goal is to become a skilled engineer in the field of electronics and AI.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section>
+        <h2>Skills</h2>
+        <ul>
+            <li>Embedded Systems</li>
+            <li>VLSI Design</li>
+            <li>Java Programming</li>
+            <li>C Programming</li>
+            <li>Artificial Intelligence</li>
+        </ul>
+    </section>
+
+    <!-- Projects -->
+    <section>
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Fake Currency Detection</h3>
+            <p>
+                AI-based system that detects fake currency using the Random Forest algorithm.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Traffic Management System</h3>
+            <p>
+                AI-based traffic management system for efficient spectrum utilization in 5G networks.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Smart Intrusion Detection System</h3>
+            <p>
+                Fiber optic based smart intrusion detection system for security monitoring.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section>
+        <h2>Contact</h2>
+        <p><b>Phone:</b> 8610497002</p>
+        <p><b>Email:</b> tgopi485@gmail.com</p>
+        <p><b>GitHub:</b> github.com/tgopi485</p>
+        <p><b>LinkedIn:</b> View Profile</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 T. Gopi</p>
+    </footer>
+
+</body>
+</html>
